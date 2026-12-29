@@ -28,7 +28,7 @@ export function App() {
 
   return (
     <main>
-      <h1>Fretboard</h1>
+      <h1>PROgress</h1>
 
       <section className="listen" aria-label="Microphone">
         <div className="meter" ref={meter} aria-hidden="true">

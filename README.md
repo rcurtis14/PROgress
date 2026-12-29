@@ -1,4 +1,4 @@
-# Fretboard
+# PROgress
 
 An app for learning the notes on the guitar neck. So far it draws the neck and
 shows how loudly it hears you play.
